@@ -47,4 +47,4 @@ If your software includes codes or any content with a license that is not [EUPL 
 
 ## Acknowledgements
 
-If appropriate, insert at the bottom of the README](README.md) file all the support for this software, like any funding projects.
+If appropriate, insert at the bottom of the [README](README.md) file all the support for this software, like any funding projects.
